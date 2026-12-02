@@ -50,3 +50,11 @@ HTML 元素是从开始标签（start tag）到结束标签（end tag）之间�
 ### 4. HTML区块
 -   `<div>` 是块级元素，它独占一行，可以设置宽度、高度以及边距等样式属性。它适合用于创建页面的大块结构，例如页面的主体区域、容器、布局等。
 -   `<span>` 是行内元素，它不会独占一行，宽度默认由其内容决定。它适合用于对文本或其他行内元素进行样式化、标记或包裹。
+
+### 5. HTML图像
+- 定义语法：
+ `<img src="url" alt="some_text">`
+ > **前半部分**：src 指 "source"，意思是源属性，它的值是图像的 URL 地址
+ > URL 指存储图像的位置，如果名为 "pulpit.jpg" 的图像位于 www.runoob.com 的 images 目录中，那么其 URL 为 [http://www.runoob.com/images/pulpit.jpg](https://www.runoob.com/images/pulpit.jpg)
+ > ***添加图片的相对位置时，需要图片文件和HTML文件在同一文件夹内，注意名称不要敲错***
+ > **后半部分**：alt 属性用来为图像定义一串预备的可替换的文本，就是当浏览器加载不出图片时会出现的文字
