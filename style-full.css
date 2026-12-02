@@ -1,0 +1,57 @@
+/* 第2章 + 第8章：全局重置，盒模型算进宽高 */
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background-color: #fdf6e3;   /* 第4章：秋日暖色背景 */
+}
+
+header {
+  background-color: #d2691e;   /* 巧克力色，秋日感 */
+  color: white;
+  padding: 24px;
+  text-align: center;          /* 第5章 */
+}
+
+/* 第19章 + 第23章：图片画廊（完整版） */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;     /* 图片在货架上居中 */
+  padding: 20px;
+  max-width: 900px;            /* 最宽900px，屏幕再宽也不散开 */
+  margin: 0 auto;              /* 货架本身在页面中居中 */
+}
+
+.gallery img {
+  width: 220px;
+  height: 160px;
+  object-fit: cover;           /* 等比例填满裁切，不变形 */
+  border-radius: 8px;          /* 第21章：圆角 */
+  cursor: pointer;             /* 第16章：小手，暗示可点击 */
+  transition: transform 0.3s;  /* 第22章：平滑过渡 */
+}
+
+.gallery img:hover {
+  transform: scale(1.05);      /* 第16章：悬停放大 5% */
+}
+
+/* 第9章 + 第10章：信息区卡片（完整版） */
+#info {
+  max-width: 600px;
+  margin: 10px auto;           /* 限宽 + 水平居中 */
+  padding: 20px;
+  background: white;
+  border-radius: 8px;          /* 圆角 */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);  /* 淡阴影，浮起来 */
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  color: #888;                 /* 灰色小字，退到后面 */
+  padding: 20px;               /* 上下留白 */
+}

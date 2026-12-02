@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;  /* 使用无衬线字体 */
+  line-height: 1.6;    /* 提高行间距 */
+  margin: 0;    /* 去除默认边距 */
+  background-color: #fdf6e3;   /* 设置背景颜色 */
+}
+header {
+  background-color: #d2691e;   /* 设置标题背景颜色 */
+  color: white;
+  padding: 24px;  /* 设置标题内边距 */
+  text-align: center;          /* 标题居中 */
+}
+
+.gallery {
+  display: flex;  /* 使用弹性布局 */
+  flex-wrap: wrap;  /* 允许换行 */
+  justify-content: center;  /* 居中对齐 */  
+  gap: 12px;   /* 设置图片间距 */
+}
+
+.gallery img {
+  width: 220px;  /* 设置图片宽度 */
+  height: 160px;   /* 设置图片高度 */
+  object-fit: cover;  /* 保持图片比例 */    
+}
+#info {
+  padding: 20px;  /* 设置信息区域的内边距 */
+  text-align: center;  /* 文本居中 */
+}
