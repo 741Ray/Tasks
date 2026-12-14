@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geek 招新 - 新思路</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== 导航栏（固定 + 页内跳转 + 外链）========== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home">GEEK</a>
+      <ul class="nav-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#introduction">介绍</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#contact">联系我们</a></li>
+        <li><a href="#questions">问答</a></li>
+        <li><a href="https://campus.new-thread.com/" target="_blank" rel="noopener">加入新思路 ↗</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== 中央 Logo + 首页插画 ========== -->
+  <header id="home" class="hero">
+    <div class="hero-logo">
+      <img src="images/decoration_Geek.png" alt="Geek 标志">
+    </div>
+    <div class="hero-art">
+      <img src="images/background_Homepage.png" alt="Geek 组成员工作场景插画">
+    </div>
+    <a class="scroll-hint" href="#introduction">向下探索 ↓</a>
+  </header>
+
+  <!-- ========== Introduction 四个左右交替卡片 ========== -->
+  <section id="introduction" class="section introduction">
+    <h2 class="section-title">Introduction <span class="title-arrow">▾</span></h2>
+
+    <!-- 卡片1：开发程序猿（图右文左）-->
+    <article class="intro-card">
+      <div class="intro-text">
+        <h3>开发程序猿</h3>
+        <p class="quote">"Stay Hungry, Stay Foolish"</p>
+        <p><strong>前端：</strong>前端开发是创建 Web 或 app 视觉界面呈现给用户的过程，通过 HTML、CSS 及 JavaScript 以及衍生出来的各种技术、框架、解决方案，实现互联网产品的用户界面交互。</p>
+        <p><strong>后端：</strong>通常也称服务器端开发，不对用户显示，负责处理前端的请求，进行逻辑处理和数据交互。</p>
+        <p><strong>客户端：</strong>移动应用开发是为了小型、无线计算设备编写软件的流程和程序的集合，例如智能手机或平板电脑。</p>
+      </div>
+      <div class="intro-img">
+        <img src="images/Geek_Programmer.png" alt="程序猿插画">
+      </div>
+    </article>
+
+    <!-- 卡片2：产品经理（图左文右）-->
+    <article class="intro-card reverse">
+      <div class="intro-text">
+        <h3>产品经理</h3>
+        <p class="quote">"好的软件的特征是，明明没用过，但总觉得用过似的。"</p>
+        <p>PM 是针对某一项或是某一类的产品进行规划和管理的人员。PM 需要拥有缜密的产品逻辑思维，研究用户心理，负责产品的整个生命周期。</p>
+        <p>PM 参与产品的 UI 和交互设计，为设计和开发确定产品原型，能够将产品变得有个性，操作变得舒适简单、自由。</p>
+        <p>PM 需要一定的文档能力和沟通能力，能够在团队合作的过程中跟各个角色进行有效沟通。</p>
+      </div>
+      <div class="intro-img">
+        <img src="images/Geek_PM.png" alt="产品经理插画">
+      </div>
+    </article>
+
+    <!-- 卡片3：游戏开发（图右文左）-->
+    <article class="intro-card">
+      <div class="intro-text">
+        <h3>游戏开发</h3>
+        <p class="quote">"TECH OTAKUS SAVE THE WORLD"</p>
+        <p>对游戏开发的热爱和追求，使我们相聚于此。涉及计算机图形学的学习，我们使用物理模拟引擎 Unity 开发我们所追求的世界。</p>
+        <p>一个故事，一个角色，在我们的世界里改变现实，创造新的可能。我们参与，我们改变，我们创造……</p>
+      </div>
+      <div class="intro-img">
+        <img src="images/Geek_Game.png" alt="游戏开发插画">
+      </div>
+    </article>
+
+    <!-- 卡片4：安全（图左文右）—— 按改动要求替换原游戏美术 -->
+    <article class="intro-card reverse">
+      <div class="intro-text">
+        <h3>安全</h3>
+        <p class="quote">"路漫漫其修远兮，非大毅力者不能"</p>
+        <p>我们主要学习 Web 安全和二进制安全。在 Web 安全中我们将学习和实践 Web 漏洞挖掘技术，也将探索和讨论 Web 安全实践的方法。</p>
+        <p>在二进制安全中我们专注于分析和防御与计算机程序、系统相关的威胁，同时实践漏洞分析和修补。耐心和钻研缺一不可。</p>
+      </div>
+      <div class="intro-img">
+        <img src="images/Geek_security.png" alt="安全方向插画">
+      </div>
+    </article>
+  </section>
+
+  <!-- ========== About Us 三张小卡片 ========== -->
+  <section id="about" class="section about">
+    <h2 class="section-title">About Us <span class="title-arrow">▾</span></h2>
+    <div class="about-cards">
+      <article class="about-card">
+        <div class="about-icon"><img src="images/about_Time.png" alt="每周例会"></div>
+        <h3>技术例会</h3>
+        <p>每周我们会举行一次技术例会，用来汇报我们的学习内容，供成员之间交流学习。</p>
+      </article>
+      <article class="about-card">
+        <div class="about-icon"><img src="images/about_Diversity.png" alt="多元化"></div>
+        <h3>多元化</h3>
+        <p>多元化是我们的特色。在这里，你可以拥有多种方向选择，前后端、安全、AI、产品/设计、游戏等。</p>
+      </article>
+      <article class="about-card">
+        <div class="about-icon"><img src="images/about_Speech.png" alt="耐心毅力"></div>
+        <h3>耐心与毅力</h3>
+        <p>耐心、毅力是我们必备的品质，每周我们会至少花 30 小时在实验室中，以保证技术的精进。</p>
+      </article>
+    </div>
+    <img class="about-leaf" src="images/decoration_Leaves.png" alt="装饰">
+  </section>
+
+  <!-- ========== Contact Us（邮箱复制 + 链接跳转 + 二维码）========== -->
+  <section id="contact" class="section contact">
+    <h2 class="section-title">Contact Us <span class="title-arrow">▾</span></h2>
+    <div class="contact-box">
+      <p class="contact-lead">热爱计算机，具有 geek 精神，喜欢 DIY，动手能力较强</p>
+      <ul class="contact-list">
+        <li>有编程 / 算法 / 硬件基础为佳（有作品可附上）</li>
+        <li>有足够的空余时间，热爱思考，对事物有自己的见解</li>
+      </ul>
+      <p class="contact-note">ps：非新思路统招只有通过发送邮件自我介绍后，收到邮件回执后才会被允许进群。在读学生都可邮件报名加入（信中需备注个人基本信息以及意向方向，此招新活动为长期招新）。</p>
+
+      <div class="email-row">
+        <span id="email-text">newthread_geek@outlook.com</span>
+        <button id="copy-btn" type="button">复制邮箱</button>
+      </div>
+
+      <div class="contact-links">
+        <a href="mailto:newthread_geek@outlook.com">发送邮件</a>
+        <a href="https://campus.new-thread.com/" target="_blank" rel="noopener">加入新思路</a>
+        <a href="https://github.com/ntgeek" target="_blank" rel="noopener">GitHub</a>
+      </div>
+
+      <div class="qrcode">
+        <img src="images/qrcode_1699620268564.jpg" alt="2023 级 Geek 招新 QQ 群二维码">
+        <p>扫码二维码，加入群聊（2023 级）</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== More Questions 折叠问答 ========== -->
+  <section id="questions" class="section faq">
+    <h2 class="section-title">More Questions <span class="title-arrow">▾</span></h2>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">1. 什么是 Geek（极客）？Geek 精神又是什么？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>拥有好奇之心，改变之力，爱钻研，能折腾。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">2. 招新是安排在什么时间？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>按照惯例，正式招新时间是在 9 月下旬 ~ 10 月上旬，不过今年会有一些改动，笔试地点一般在 9 号教学楼。如果想要了解我们，可以加入我们的 QQ 群，招新具体的安排 / 变动会在招新群通知。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">3. 我们有考核吗？考核流程是怎样的呀？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>嗯……我们一共有一轮笔试和两轮面试。权衡技术、经验和学习能力，第一轮是一些视野性的题目，淘汰率并不高。第二轮单独面试，根据你的笔试提出技术相关的问题、兴趣爱好、个人看法。最后一轮群面，首先问及时间分配上的问题，其次也会向你提出各种奇怪的问题。这一轮中许多题目其实并不难，也无标准答案，重在考察同学们在压力下的逻辑思维。全部通过成为预备成员啦。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">4. 考核是怎样的形式？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>在考核期间每人会拥有一位"长者"带你入门，学习技术与知识，交流经验与想法。完成每周的新人任务后再进行一次考核筛选后就可以成为 Geek 组正式成员啦！在考核期必须满足每周 30 个小时在实验室哦，所以考核期也不可以懈怠哦！</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">5. 进入 Geek 组之后都有什么福利呢？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>一对一的新人指引，每一个成员都有会一个 mentor，带你初入门槛，与你一同成长。组内管理较宽松，在尊重其他人的前提下可以尽情发挥自己的个性。打破平淡，与同样疯狂的人把疯狂的 idea 实现，磨砺耐性、培养思维、成就梦想。Lab 设备 / 网络资源充足，闲暇之余也有组织活动。更有许多的故事等你来听~</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">6. 进入团队会影响我的日常学习吗？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>你要知道大学是一个可以自由安排自己学习生活的地方。如果你想在上课之余充实自己、激励自己，最好的方法就是和比自己更优秀的人在一起。团队不缺优秀的人，而我们也期待同样优秀的你，让我们一起前进！小组里也有不少保研、考研的前辈们，大部分都能找到一个平衡点，而且团队的经历对你日后读研、工作都大有裨益。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">7. 老师以及学长学姐们的期望是什么？ <span class="faq-icon">+</span></button>
+        <div class="faq-a"><p>我们希望你有很强的自学能力，同时关注新事物、新技术，喜欢挑战，逻辑性强，善于和各种文化的人合作。"每个人都可以做自己想做的事情，每个人的方向不一样。如果你想做产品或有不错的 idea，那么就可以找志同道合的人一起合作。"</p></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer>
+    <p>&copy; 2023 新思路 Geek 组 · Keep Curiosity. The Power Of Change.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
