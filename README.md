@@ -10,5 +10,5 @@
 
 ### 🌐 网页作品
 两个网页都已挂载在 GitHub Pages 上，点击链接即可打开：
-- 🍂 **校园秋景盘点**（点击图片显示地点）：https://741Ray.github.io/Tasks/
+- 🍂 **校园秋景盘点**：https://741Ray.github.io/Tasks/
 - 🎮 **Geek 招新网站复刻**：https://741Ray.github.io/Tasks/recruit/
