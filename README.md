@@ -9,8 +9,6 @@
 ### ***未来这个仓库里会持续更新我在Geek组考核期的全部学习记录👣敬请期待！***
 
 ### 🌐 网页作品
-两个网页都已挂载在 GitHub Pages 上，点链接就能打开：
+两个网页都已挂载在 GitHub Pages 上，点击链接即可打开：
 - 🍂 **校园秋景盘点**（点击图片显示地点）：https://741Ray.github.io/Tasks/
 - 🎮 **Geek 招新网站复刻**：https://741Ray.github.io/Tasks/recruit/
-
-> 秋景网页是仓库首页，招新网站在 `recruit/` 子目录，所以网址末尾多了 `/recruit/`。两个作品互不干扰。
