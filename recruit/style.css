@@ -71,24 +71,17 @@ img { max-width: 100%; display: block; }
 .hero-logo {
   margin: 30px auto 0;
   max-width: 380px;
-  /* 入场动画放在父容器上：淡入 + 轻微下滑 */
-  animation: logo-fade-in 1.5s ease-out both;
 }
 
 .hero-logo img {
   width: 100%;
-  /* 悬停放大放在图片上：transition 让缩放平滑过渡 */
+  /* 悬停放大：transition 让缩放平滑过渡 */
   transition: transform 0.3s ease;
 }
 
 /* 鼠标悬停时卡片略微放大（原要求的效果） */
 .hero-logo:hover img {
   transform: scale(1.08);
-}
-
-@keyframes logo-fade-in {
-  from { opacity: 0; transform: translateY(-20px); }
-  to   { opacity: 1; transform: translateY(0); }
 }
 
 .hero-slogan {
